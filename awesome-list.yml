@@ -110,6 +110,8 @@ categories:
 
   - name: Other
     items:
+    - github: NikKurkov/sitewatcher
+      description: Website uptime, TLS certificate and domain expiry monitoring with public status pages.
     - uri: https://backstage.io
       github: backstage/backstage
     - uri: https://crossplane.io
